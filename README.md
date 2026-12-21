@@ -4,15 +4,17 @@ Claude Code 插件市场，包含 `kmp-code-style`：Kotlin Multiplatform 项目
 
 ## 安装
 
+> 私有仓库：需要先被加为协作者，并且本机 git 能访问该仓库（`git ls-remote https://github.com/MilkBeeno/KMPSkills.git` 能成功）。
+
 ```bash
-claude plugin marketplace add <本仓库 git 地址>
+claude plugin marketplace add MilkBeeno/KMPSkills
 claude plugin install kmp-code-style@kmp-tools
 ```
 
 或在 Claude Code 会话中：
 
 ```
-/plugin marketplace add <本仓库 git 地址>
+/plugin marketplace add MilkBeeno/KMPSkills
 /plugin install kmp-code-style@kmp-tools
 ```
 
