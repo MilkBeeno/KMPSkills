@@ -6,11 +6,7 @@ Kotlin Multiplatform 项目代码规范 skill：`kmp-code-style`。
 
 skill 本体在 [`plugins/kmp-code-style/skills/kmp-code-style/`](plugins/kmp-code-style/skills/kmp-code-style/)，符合通用的 Agent Skills 格式（一个目录 + `SKILL.md`），因此除 Claude Code 外，也能用于其他支持 SKILL.md 的 AI 编码工具。
 
-> **私有仓库**：安装前需要被加为仓库协作者，并确认本机 git 能访问：
->
-> ```bash
-> git ls-remote https://github.com/MilkBeeno/KMPSkills.git
-> ```
+本仓库公开，无需任何权限即可安装（本机需已安装 git）。
 
 ---
 
