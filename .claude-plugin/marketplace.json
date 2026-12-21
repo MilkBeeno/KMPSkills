@@ -1,0 +1,12 @@
+{
+  "name": "kmp-tools",
+  "owner": { "name": "hulinchun" },
+  "plugins": [
+    {
+      "name": "kmp-code-style",
+      "source": "./plugins/kmp-code-style",
+      "description": "Kotlin Multiplatform 代码规范 skill",
+      "version": "1.0.0"
+    }
+  ]
+}

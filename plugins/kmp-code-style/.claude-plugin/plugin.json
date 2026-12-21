@@ -1,0 +1,6 @@
+{
+  "name": "kmp-code-style",
+  "version": "1.0.0",
+  "description": "Kotlin Multiplatform / Compose Multiplatform 代码规范：项目结构、命名、expect/actual、协程与 Flow、Compose UI、数据层、测试与评审清单。",
+  "keywords": ["kotlin", "kmp", "compose-multiplatform", "code-style", "review"]
+}
